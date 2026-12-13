@@ -1,0 +1,1 @@
+document.getElementById('signin').addEventListener('click',()=>alert('Demo website: connect your authentication service here.'));
